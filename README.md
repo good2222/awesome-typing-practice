@@ -25,6 +25,7 @@ A curated list of resources for learning touch typing, building speed, and impro
 | [10FastFingers](https://10fastfingers.com/) | Classic one-minute test of common words, available in many languages. |
 | [KeyHero](https://www.keyhero.com/) | Quote-based tests with stats tracking and per-key analysis. |
 | [Typings.gg](https://typings.gg/) | Ultra-minimal, distraction-free typing test. |
+| [KeyForge](https://keyforge.dpdns.org/) | Free no-sign-up touch-typing trainer with RU/EN/UK layouts, weak-key drills, Python/JS/HTML-CSS code modes, challenge links, and 1v1 online duels (Russian UI). |
 
 ## Learning to Touch Type
 
